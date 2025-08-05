@@ -1,0 +1,114 @@
+body{
+    font-family: poppins, sans-serif;
+    background : linear-gradient(to right, #07284d, #4a90e2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container{
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(231, 143, 36, 0.1);
+    width: 400px;
+    text-align: center;
+}
+
+h1{
+    color: black;
+    margin-bottom: 20px;
+}
+
+form div{
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label{
+    font-weight: 500;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input[type="url"],
+input[type="text"]{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+}
+
+button{
+    background-color: #4a90e2;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover{
+    background-color: #357ac9;
+}
+#short-it{
+    background-color: #4a90e2;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+#short-it:hover{
+    background-color: #357ac9;
+}
+h2{
+    color: #555;
+    margin-top: 30px;
+}
+ul{
+    list-style: none;
+    padding: 0;
+}
+li{
+    background-color: #fafafa;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+li a{
+    color: #4a90e2;
+    text-decoration: none;
+    font-weight: 500;
+}
+ li a:hover{
+    text-decoration: underline;
+}
+shortened-urls{
+    display: block;
+    background-color: #f0f8ff;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 15px;
+    text-align: center;
+    font-size: 1rem;
+    color: #333;
+ }
+ #button{
+    position: absolute;
+    bottom: 0;
+
+}
+ 
+#dateTime{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    font-size: 14px;
+    margin: 0;
+}
